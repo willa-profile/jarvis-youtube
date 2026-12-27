@@ -1,30 +1,29 @@
-# J.A.R.V.I.S. for YouTube — NEON//NOIR 5.2.0
+# J.A.R.V.I.S. for YouTube — FLIGHT DECK 5.3.0
 
 J.A.R.V.I.S. adds a browser-based voice assistant, a conversational input panel, natural-language YouTube search, and a compact video shortlist. It runs as a userscript through [Violentmonkey](https://violentmonkey.github.io/) and does not require a separate application for its basic, rule-based mode.
 
 **Languages:** [Русский](README-RU.md) · English
 
-## What's new in 5.2.0
+## What's new in 5.3.0
 
-- Reworked the interface with the NEON//NOIR visual theme: matte dark surfaces, cyan highlights, restrained accent colors, and clearer control states.
-- Improved the layout of the panel, chat, and video shelf, including narrower-window behavior.
-- Restyled video cards, buttons, switches, inputs, expandable sections, and microphone states.
-- Added clearer keyboard-focus indicators and support for the operating system's reduced-motion preference.
-- The search, command recognition, recommendation, and provider logic was not rewritten in this release. Version 5.2.0 is primarily a visual refresh, not a replacement engine.
+- Replaced the dark NEON//NOIR look with **FLIGHT DECK**: warm ivory surfaces, a subtle drafting grid, instrument-blue controls, and restrained amber status accents.
+- Reworked the assistant panel, conversation window, video shortlist, buttons, form controls, and microphone control as one visual system.
+- Removed the heavy glass/blur treatment and neon glow in favor of solid surfaces, crisp separators, and clearer type hierarchy.
+- Kept the search, command recognition, recommendation, voice, and provider logic unchanged. This release is a visual redesign, not a new AI engine.
 
 ## Install with Violentmonkey
 
-**Quick install:** [Install J.A.R.V.I.S. 5.2.0](https://raw.githubusercontent.com/willa-profile/jarvis-youtube/main/JARVIS-YouTube-5.2.0.user.js). With Violentmonkey installed, the browser should show an installation prompt. Review the script and confirm installation. If the prompt does not appear, use the manual steps below.
+**Quick install:** [Install J.A.R.V.I.S. 5.3.0](https://raw.githubusercontent.com/willa-profile/jarvis-youtube/main/JARVIS-YouTube-5.3.0.user.js). With Violentmonkey installed, the browser should show an installation prompt. Review the script and confirm installation. If the prompt does not appear, use the manual steps below.
 
 1. Install **Violentmonkey** from your browser's official extension store. See the [Violentmonkey website](https://violentmonkey.github.io/).
 2. Open the Violentmonkey dashboard from the browser toolbar.
 3. Click **+** and choose **New** (or **New script**, depending on the browser UI).
 4. Remove the template code in the editor.
-5. Open `JARVIS-YouTube-5.2.0.user.js`, copy the entire file, and paste it into the editor.
+5. Open `JARVIS-YouTube-5.3.0.user.js`, copy the entire file, and paste it into the editor.
 6. Save with **Ctrl+S**.
 7. Open or refresh [YouTube](https://www.youtube.com/). J.A.R.V.I.S. should appear near the search bar.
 
-If an older copy is already installed, update that copy or disable it before enabling 5.2.0. Do not run multiple copies simultaneously; they may conflict.
+If an older copy is already installed, update that copy or disable it before enabling 5.3.0. Do not run multiple copies simultaneously; they may conflict.
 
 ## First steps
 
@@ -53,7 +52,7 @@ Example requests:
 
 **Limit:** video evaluation uses visible titles, descriptions, channel names, and page metrics. The script does not claim to have watched or analyzed the full video itself.
 
-## Optional AI and voice integrations
+## Optional model and voice integrations
 
 These integrations are optional and require separate configuration.
 
@@ -71,7 +70,7 @@ Local inference uses your computer's CPU and memory. Performance depends on the 
 
 Groq is a cloud service and requires your own API key. Enabling it sends the relevant prompts to Groq's servers. Never publish or share your key.
 
-### External assistant / AI providers
+### External model providers
 
 External providers require their own setup. Depending on the provider, requests may leave your computer and may incur separate charges. Do not enable a provider unless you understand its privacy and billing terms.
 
